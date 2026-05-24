@@ -17,7 +17,7 @@ function App() {
   const year = 2026;
   const MAX = 50;
 
-  // PR  
+  // this is the pull request
   // Handle form submission
   const handleSubmit = (e) => {
     e.preventDefault();
