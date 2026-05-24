@@ -84,7 +84,7 @@ function App() {
     setStudents(students.map(s => {
       if (s.id === studentId) {
         const newGrades = [];
-        for (let i = 0; i < 5; i++) {
+        for (let i = 0; i < 3; i++) {
           newGrades.push(Math.floor(Math.random() * 100));
         }
         const newAvg = newGrades.reduce((a, b) => a + b, 0) / newGrades.length;
