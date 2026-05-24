@@ -17,7 +17,7 @@ function App() {
   const year = 2026;
   const MAX = 50;
 
-  // PR  
+  // this is the pull request
   // Handle form submission
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -84,7 +84,7 @@ function App() {
     setStudents(students.map(s => {
       if (s.id === studentId) {
         const newGrades = [];
-        for (let i = 0; i < 5; i++) {
+        for (let i = 0; i < 3; i++) {
           newGrades.push(Math.floor(Math.random() * 100));
         }
         const newAvg = newGrades.reduce((a, b) => a + b, 0) / newGrades.length;
